@@ -1,6 +1,7 @@
 # One Line for 2027: Bitcoin and AI
 
 ![make.fun](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)
+![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/shubings/makefun-one-line-2027-20261211/rank.svg)
 
 A make.fun entry. One honest, checkable prediction about Bitcoin and AI agents in 2027.
 
